@@ -15,4 +15,4 @@ SRC_URI:append = " \
 OPENEULER_REPO_NAMES += "src-kernel-5.10-tag-rockchip"
 
 #add COMPATIBLE_MACHINE
-COMPATIBLE_MACHINE = "ok3568|ryd-3568|ok3588|ok3399|roc-rk3588s-pc|orangepi4-lts|orangepi5"
+COMPATIBLE_MACHINE = "ok3568|ryd-3568|ok3588|ok3399|roc-rk3588s-pc|orangepi4-lts|orangepi5|scb600"
