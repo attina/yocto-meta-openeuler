@@ -18,7 +18,7 @@
 
 	chosen {
 		stdout-path = "serial2:1500000n8";
-		bootargs = "pci=pcie_bus_safe isolcpus=2-5 pcie_aspm=off default_hugepagesz=2m hugepagesz=2m hugepages=256 hugepagesz=32m hugepages=8 isolcpus=2-5";
+		bootargs = "rw root=PARTUUID=614e0000-0000 rootfstype=ext4 rootwait pci=pcie_bus_safe isolcpus=2-5 pcie_aspm=off default_hugepagesz=2m hugepagesz=2m hugepages=256 hugepagesz=32m hugepages=8 isolcpus=2-5";
 	};
 
 	gmac_uio0: uio@fe300000 {
