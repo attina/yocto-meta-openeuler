@@ -19,6 +19,7 @@ SRC_URI:append = " \
 
 SRC_URI:append:rk3399 = " file://rk3399-picocom.dtsi \
         file://rk3399-picocom-scb600.dts \
+        file://rk3399-picocom-scb605.dts \
         "
 
 do_configure:append:scb600() {
@@ -26,8 +27,12 @@ do_configure:append:scb600() {
     cp ${UNPACKDIR}/rk3399-picocom-scb600.dts ${S}/arch/arm64/boot/dts/rockchip
 }
 
+do_configure:append:scb605() {
+    cp ${UNPACKDIR}/rk3399-picocom.dtsi ${S}/arch/arm64/boot/dts/rockchip
+    cp ${UNPACKDIR}/rk3399-picocom-scb605.dts ${S}/arch/arm64/boot/dts/rockchip
+}
 
 OPENEULER_REPO_NAMES += "src-kernel-5.10-tag-rockchip"
 
 #add COMPATIBLE_MACHINE
-COMPATIBLE_MACHINE = "ok3568|ryd-3568|ok3588|ok3399|roc-rk3588s-pc|orangepi4-lts|orangepi5|scb600"
+COMPATIBLE_MACHINE = "ok3568|ryd-3568|ok3588|ok3399|roc-rk3588s-pc|orangepi4-lts|orangepi5|scb600|scb605"
