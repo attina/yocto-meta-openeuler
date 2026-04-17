@@ -1,0 +1,35 @@
+From e888dff38cfe544a6bff9d4d1016cd8f5acd8836 Mon Sep 17 00:00:00 2001
+From: OpenEmbedded <oe.patch@oe>
+Date: Fri, 17 Apr 2026 15:56:03 +0800
+Subject: [PATCH] add PCA_IO defines in rockchip inc
+
+
+diff --git a/include/dt-bindings/pinctrl/rockchip.h b/include/dt-bindings/pinctrl/rockchip.h
+index e9b8fbb91..98922a678 100644
+--- a/include/dt-bindings/pinctrl/rockchip.h
++++ b/include/dt-bindings/pinctrl/rockchip.h
+@@ -102,4 +102,21 @@
+ #define EXTIO_GPIO_P26  22
+ #define EXTIO_GPIO_P27  23
+ 
++#define PCA_IO0_0          0
++#define PCA_IO0_1          1
++#define PCA_IO0_2          2
++#define PCA_IO0_3          3
++#define PCA_IO0_4          4
++#define PCA_IO0_5          5
++#define PCA_IO0_6          6
++#define PCA_IO0_7          7
++#define PCA_IO1_0          8
++#define PCA_IO1_1          9
++#define PCA_IO1_2          10
++#define PCA_IO1_3          11
++#define PCA_IO1_4          12
++#define PCA_IO1_5          13
++#define PCA_IO1_6          14
++#define PCA_IO1_7          15
++
+ #endif
+-- 
+2.53.0
+
